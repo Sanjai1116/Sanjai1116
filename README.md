@@ -1,13 +1,13 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:080B10,35:17130B,70:59451F,100:C9A24D&height=230&section=header&text=Sanjai%20S&fontSize=58&fontColor=F4D58D&fontAlignY=38&desc=COMPUTER%20SCIENCE%20%7C%20CYBERSECURITY%20%7C%20DEVELOPMENT&descSize=14&descColor=E8D7AE&descAlignY=60&animation=fadeIn" width="100%" alt="Sanjai S Gold Profile Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B10,45:17130B,75:59451F,100:B99A52&height=190&section=header&text=Sanjai%20S&fontSize=58&fontColor=F4D58D&fontAlignY=42&desc=COMPUTER%20SCIENCE%20%7C%20CYBERSECURITY%20%7C%20DEVELOPMENT&descSize=13&descColor=E8D7AE&descAlignY=70" width="100%" alt="Sanjai S Gold Profile Banner"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=D6B86A&center=true&vCenter=true&width=760&height=45&lines=Aspiring+Cybersecurity+Analyst;SOC+Analyst;Blue+Team+Enthusiast;Software+Developer;Web+Developer;Data+Analyst;AI+Application+Developer" alt="Animated career roles"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=900&color=D6B86A&center=true&vCenter=true&width=760&height=42&lines=Aspiring+Cybersecurity+Analyst;SOC+Analyst;Blue+Team+Enthusiast;Software+Developer;Web+Developer;Data+Analyst;AI+Application+Developer" alt="Animated career roles"/>
 
 <br/>
 
@@ -45,49 +45,168 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 ### 🔐 Cybersecurity & Networking
 
-<p>
-<img src="https://img.shields.io/badge/Cybersecurity-17202B?style=flat-square&logo=owasp&logoColor=F4A340" height="28"/>
-<img src="https://img.shields.io/badge/Networking-17202B?style=flat-square&logo=cisco&logoColor=049FD9" height="28"/>
-<img src="https://img.shields.io/badge/Linux-17202B?style=flat-square&logo=linux&logoColor=FCC624" height="28"/>
-<img src="https://img.shields.io/badge/Phishing_Detection-17202B?style=flat-square&logo=protonmail&logoColor=6D9EEB" height="28"/>
-<img src="https://img.shields.io/badge/RBAC-17202B?style=flat-square&logo=keycloak&logoColor=4D9DE0" height="28"/>
-<img src="https://img.shields.io/badge/TryHackMe-17202B?style=flat-square&logo=tryhackme&logoColor=E94B35" height="28"/>
-<img src="https://img.shields.io/badge/Cisco_Packet_Tracer-17202B?style=flat-square&logo=cisco&logoColor=049FD9" height="28"/>
-</p>
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://img.icons8.com/color/96/security-checked.png" width="48" alt="Cybersecurity"/><br/>
+<sub>Cybersecurity</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=cisco" width="48" alt="Networking"/><br/>
+<sub>Networking</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux"/><br/>
+<sub>Linux</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.icons8.com/color/96/fishing.png" width="48" alt="Phishing Detection"/><br/>
+<sub>Phishing Detection</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.icons8.com/color/96/access-control.png" width="48" alt="RBAC"/><br/>
+<sub>RBAC</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=tryhackme" width="48" alt="TryHackMe"/><br/>
+<sub>TryHackMe</sub>
+</td>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=cisco" width="48" alt="Cisco Packet Tracer"/><br/>
+<sub>Packet Tracer</sub>
+</td>
+</tr>
+</table>
 
 ### 💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css&perline=7" height="52" alt="Python JavaScript HTML CSS icons"/>
-<img src="https://img.shields.io/badge/SQL-17202B?style=flat-square&logo=mysql&logoColor=4479A1" height="28"/>
-</p>
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=python" width="50" alt="Python"/><br/>
+<sub>Python</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=js" width="50" alt="JavaScript"/><br/>
+<sub>JavaScript</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=html" width="50" alt="HTML5"/><br/>
+<sub>HTML5</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=css" width="50" alt="CSS3"/><br/>
+<sub>CSS3</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=mysql" width="50" alt="SQL"/><br/>
+<sub>SQL</sub>
+</td>
+</tr>
+</table>
 
 ### ⚙️ Libraries & Frameworks
 
-<p>
-<img src="https://skillicons.dev/icons?i=flask,react,opencv&perline=7" height="52" alt="Flask React OpenCV icons"/>
-<img src="https://img.shields.io/badge/Streamlit-17202B?style=flat-square&logo=streamlit&logoColor=FF4B4B" height="28"/>
-<img src="https://img.shields.io/badge/MediaPipe-17202B?style=flat-square&logo=google&logoColor=4285F4" height="28"/>
-</p>
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=flask" width="50" alt="Flask"/><br/>
+<sub>Flask</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=streamlit" width="50" alt="Streamlit"/><br/>
+<sub>Streamlit</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=react" width="50" alt="React"/><br/>
+<sub>React</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=opencv" width="50" alt="OpenCV"/><br/>
+<sub>OpenCV</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/MP-4285F4?style=for-the-badge&logo=google&logoColor=white" height="28" alt="MediaPipe"/><br/>
+<sub>MediaPipe</sub>
+</td>
+</tr>
+</table>
 
 ### 📊 Data Analytics & AI
 
-<p>
-<img src="https://img.shields.io/badge/Pandas-17202B?style=flat-square&logo=pandas&logoColor=150458" height="28"/>
-<img src="https://img.shields.io/badge/NumPy-17202B?style=flat-square&logo=numpy&logoColor=4DABCF" height="28"/>
-<img src="https://img.shields.io/badge/Matplotlib-17202B?style=flat-square&logo=plotly&logoColor=3F8FC5" height="28"/>
-<img src="https://img.shields.io/badge/Seaborn-17202B?style=flat-square&logo=python&logoColor=3776AB" height="28"/>
-<img src="https://img.shields.io/badge/Machine_Learning-17202B?style=flat-square&logo=scikitlearn&logoColor=F7931E" height="28"/>
-<img src="https://img.shields.io/badge/NLP-17202B?style=flat-square&logo=googlegemini&logoColor=8E75B2" height="28"/>
-<img src="https://img.shields.io/badge/Generative_AI-17202B?style=flat-square&logo=google&logoColor=4285F4" height="28"/>
-</p>
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas"/><br/>
+<sub>Pandas</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy"/><br/>
+<sub>NumPy</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" height="28" alt="Matplotlib"/><br/>
+<sub>Matplotlib</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" height="28" alt="Seaborn"/><br/>
+<sub>Seaborn</sub>
+</td>
+<td align="center" width="110">
+<img src="https://img.shields.io/badge/ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="28" alt="Machine Learning"/><br/>
+<sub>Machine Learning</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/NLP-6A5ACD?style=for-the-badge" height="28" alt="NLP"/><br/>
+<sub>NLP</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/GenAI-4285F4?style=for-the-badge&logo=google&logoColor=white" height="28" alt="Generative AI"/><br/>
+<sub>Generative AI</sub>
+</td>
+</tr>
+</table>
 
 ### 🔧 Tools & Platforms
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,firebase,mysql,vscode,vercel&perline=7" height="52" alt="Git GitHub Firebase MySQL VS Code Vercel icons"/>
-<img src="https://img.shields.io/badge/Microsoft_Fabric-17202B?style=flat-square&logo=microsoftfabric&logoColor=E8A4CE" height="28"/>
-</p>
+<table>
+<tr>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=git" width="50" alt="Git"/><br/>
+<sub>Git</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub"/><br/>
+<sub>GitHub</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=firebase" width="50" alt="Firebase"/><br/>
+<sub>Firebase</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=mysql" width="50" alt="MySQL"/><br/>
+<sub>MySQL</sub>
+</td>
+<td align="center" width="110">
+<img src="https://skillicons.dev/icons?i=vscode" width="50" alt="VS Code"/><br/>
+<sub>VS Code</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://skillicons.dev/icons?i=vercel" width="50" alt="Vercel"/><br/>
+<sub>Vercel</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white" height="28" alt="Microsoft Fabric"/><br/>
+<sub>Microsoft Fabric</sub>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -104,14 +223,8 @@ A multi-layer phishing detection platform designed to analyze suspicious URLs an
 
 **Tech:** Python · Flask · Machine Learning · JavaScript · HTML
 
-<p>
-<a href="https://github.com/Sanjai1116/phishguard">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://phishguard-sanjai25.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/phishguard"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://phishguard-sanjai25.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 ---
 
@@ -126,11 +239,7 @@ A Python and Streamlit application that evaluates resumes against job descriptio
 
 **Tech:** Python · Streamlit · PyPDF2
 
-<p>
-<a href="https://github.com/Sanjai1116/ATS-Resume-Checker">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/ATS-Resume-Checker"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 ---
 
@@ -144,11 +253,7 @@ A hand gesture-controlled drawing application using computer vision.
 
 **Tech:** Python · OpenCV · MediaPipe
 
-<p>
-<a href="https://github.com/Sanjai1116/Gesture-Canvas">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/Gesture-Canvas"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 ---
 
@@ -163,11 +268,7 @@ A role-based college management portal with Student, Staff and Admin access.
 
 **Tech:** React · Firebase · Firestore · JavaScript
 
-<p>
-<a href="https://github.com/Sanjai1116/College-Portal">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/College-Portal"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 ---
 
@@ -181,14 +282,8 @@ An LLM-powered waste segregation assistant that classifies waste into Wet, Dry, 
 
 **Exposure:** LLMs · Prompt Engineering · Structured JSON · Responsible AI · RAG Concepts · Agentic AI Concepts
 
-<p>
-<a href="https://github.com/Sanjai1116/ecosort-ai">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://ecosort-ai-delta.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/ecosort-ai"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://ecosort-ai-delta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 ### 📈 Seasonal Agriculture Performance Analysis
 
@@ -198,11 +293,7 @@ Analyzed a 4,000-record, 28-variable agriculture dataset to identify seasonal pa
 
 **Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn
 
-<p>
-<a href="https://github.com/Sanjai1116/Seasonal-Agriculture-Performance-Analysis">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<a href="https://github.com/Sanjai1116/Seasonal-Agriculture-Performance-Analysis"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 ---
 
@@ -230,13 +321,7 @@ August 2024 – Present
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/D6B86A/Sanjai1116" alt="Sanjai GitHub contribution calendar" width="100%"/>
-
-<br/>
-
-<a href="https://github.com/Sanjai1116">
-<img src="https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjai1116&bg_color=0D1117&color=39D353&title_color=39D353&line=39D353&point=7EE787&area=true&area_color=238636&hide_border=true&custom_title=GitHub%20Contribution%20Activity" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
