@@ -1,3 +1,4 @@
+
 <!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
@@ -46,36 +47,13 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://img.icons8.com/color/96/security-checked.png" width="48" alt="Cybersecurity"/><br/>
-<sub>Cybersecurity</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=cisco" width="48" alt="Networking"/><br/>
-<sub>Networking</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux"/><br/>
-<sub>Linux</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.icons8.com/color/96/fishing.png" width="48" alt="Phishing Detection"/><br/>
-<sub>Phishing Detection</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.icons8.com/color/96/access-control.png" width="48" alt="RBAC"/><br/>
-<sub>RBAC</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=tryhackme" width="48" alt="TryHackMe"/><br/>
-<sub>TryHackMe</sub>
-</td>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=cisco" width="48" alt="Cisco Packet Tracer"/><br/>
-<sub>Packet Tracer</sub>
-</td>
+<td align="center"><img src="https://cdn.simpleicons.org/linux/FCC624" width="48" alt="Linux"/><br/><sub>Linux</sub></td>
+<td align="center"><img src="https://img.icons8.com/color/96/security-checked.png" width="48" alt="Cybersecurity"/><br/><sub>Cybersecurity</sub></td>
+<td align="center">🌐<br/><sub>Networking</sub></td>
+<td align="center">🎣<br/><sub>Phishing Detection</sub></td>
+<td align="center">🛡️<br/><sub>RBAC</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/tryhackme/212C42" width="48" alt="TryHackMe"/><br/><sub>TryHackMe</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/cisco/049FD9" width="48" alt="Cisco"/><br/><sub>Packet Tracer</sub></td>
 </tr>
 </table>
 
@@ -83,26 +61,11 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=python" width="50" alt="Python"/><br/>
-<sub>Python</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=js" width="50" alt="JavaScript"/><br/>
-<sub>JavaScript</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=html" width="50" alt="HTML5"/><br/>
-<sub>HTML5</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=css" width="50" alt="CSS3"/><br/>
-<sub>CSS3</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=mysql" width="50" alt="SQL"/><br/>
-<sub>SQL</sub>
-</td>
+<td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" width="48" alt="Python"/><br/><sub>Python</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/html5/E34F26" width="48" alt="HTML5"/><br/><sub>HTML5</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/css3/1572B6" width="48" alt="CSS3"/><br/><sub>CSS3</sub></td>
+<td align="center"><img src="https://img.icons8.com/color/96/database.png" width="48" alt="SQL"/><br/><sub>SQL</sub></td>
 </tr>
 </table>
 
@@ -110,26 +73,11 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=flask" width="50" alt="Flask"/><br/>
-<sub>Flask</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=streamlit" width="50" alt="Streamlit"/><br/>
-<sub>Streamlit</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=react" width="50" alt="React"/><br/>
-<sub>React</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=opencv" width="50" alt="OpenCV"/><br/>
-<sub>OpenCV</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/MP-4285F4?style=for-the-badge&logo=google&logoColor=white" height="28" alt="MediaPipe"/><br/>
-<sub>MediaPipe</sub>
-</td>
+<td align="center"><img src="https://cdn.simpleicons.org/flask/FFFFFF" width="48" alt="Flask"/><br/><sub>Flask</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" alt="Streamlit"/><br/><sub>Streamlit</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/react/61DAFB" width="48" alt="React"/><br/><sub>React</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="48" alt="OpenCV"/><br/><sub>OpenCV</sub></td>
+<td align="center">🎯<br/><sub>MediaPipe</sub></td>
 </tr>
 </table>
 
@@ -137,36 +85,13 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas"/><br/>
-<sub>Pandas</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy"/><br/>
-<sub>NumPy</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" height="28" alt="Matplotlib"/><br/>
-<sub>Matplotlib</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" height="28" alt="Seaborn"/><br/>
-<sub>Seaborn</sub>
-</td>
-<td align="center" width="110">
-<img src="https://img.shields.io/badge/ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="28" alt="Machine Learning"/><br/>
-<sub>Machine Learning</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://img.shields.io/badge/NLP-6A5ACD?style=for-the-badge" height="28" alt="NLP"/><br/>
-<sub>NLP</sub>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/GenAI-4285F4?style=for-the-badge&logo=google&logoColor=white" height="28" alt="Generative AI"/><br/>
-<sub>Generative AI</sub>
-</td>
+<td align="center"><img src="https://cdn.simpleicons.org/pandas/150458" width="48" alt="Pandas"/><br/><sub>Pandas</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/numpy/013243" width="48" alt="NumPy"/><br/><sub>NumPy</sub></td>
+<td align="center">📈<br/><sub>Matplotlib</sub></td>
+<td align="center">📊<br/><sub>Seaborn</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="48" alt="Scikit-learn"/><br/><sub>Machine Learning</sub></td>
+<td align="center">📝<br/><sub>NLP</sub></td>
+<td align="center">🤖<br/><sub>Generative AI</sub></td>
 </tr>
 </table>
 
@@ -174,39 +99,15 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 
 <table>
 <tr>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=git" width="50" alt="Git"/><br/>
-<sub>Git</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=github" width="50" alt="GitHub"/><br/>
-<sub>GitHub</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=firebase" width="50" alt="Firebase"/><br/>
-<sub>Firebase</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=mysql" width="50" alt="MySQL"/><br/>
-<sub>MySQL</sub>
-</td>
-<td align="center" width="110">
-<img src="https://skillicons.dev/icons?i=vscode" width="50" alt="VS Code"/><br/>
-<sub>VS Code</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<img src="https://skillicons.dev/icons?i=vercel" width="50" alt="Vercel"/><br/>
-<sub>Vercel</sub>
-</td>
-<td align="center">
-<img src="https://img.shields.io/badge/Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white" height="28" alt="Microsoft Fabric"/><br/>
-<sub>Microsoft Fabric</sub>
-</td>
+<td align="center"><img src="https://cdn.simpleicons.org/git/F05032" width="48" alt="Git"/><br/><sub>Git</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" alt="Firebase"/><br/><sub>Firebase</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" alt="MySQL"/><br/><sub>MySQL Workbench</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="48" alt="VS Code"/><br/><sub>VS Code</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="48" alt="Vercel"/><br/><sub>Vercel</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="48" alt="Microsoft"/><br/><sub>Microsoft Fabric</sub></td>
 </tr>
 </table>
-
 ---
 
 ## 🚀 Featured Projects
@@ -320,7 +221,7 @@ August 2024 – Present
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjai1116&bg_color=0D1117&color=39D353&title_color=39D353&line=39D353&point=7EE787&area=true&area_color=238636&hide_border=true&custom_title=GitHub%20Contribution%20Activity" width="100%" alt="GitHub activity graph"/>
+<img src="https://gitshine.com/graph?username=Sanjai1116&bg_color=080B10&color=39D353&title_color=39D353&line=238636&point=7EE787&area=true&area_color=0D1117&hide_border=true&custom_title=GitHub%20Contribution%20Activity&days=365" width="100%" alt="GitHub activity graph"/>
 
 </div>
 
@@ -335,7 +236,7 @@ August 2024 – Present
 <a href="https://tryhackme.com/p/sanjaigpm1106"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
 <a href="mailto:Sanjaigpm1106@gmail.com"><img src="https://img.shields.io/badge/Email-BB4430?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<br/>
+
 
 *Learning continuously. Building practically. Growing professionally.*
 
