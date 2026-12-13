@@ -16,7 +16,7 @@
 <a href="https://tryhackme.com/p/sanjaigpm1106">
 <img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 </a>
-<a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=sanjaigpm1106@gmail.com" target="_blank">
+<a href="mailto:sanjaigpm1106@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Email-Contact-BB4430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 </div>
@@ -237,7 +237,7 @@ August 2024 – Present
 <a href="https://github.com/Sanjai1116"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://linkedin.com/in/sanjais11"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://tryhackme.com/p/sanjaigpm1106"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white"/></a>
-<a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=sanjaigpm1106@gmail.com"><img src="https://img.shields.io/badge/Email-BB4430?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:sanjaigpm1106@gmail.com"><img src="https://img.shields.io/badge/Email-BB4430?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 
 
