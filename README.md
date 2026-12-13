@@ -105,9 +105,10 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 <td align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="MySQL"/><br/><sub>MySQL Workbench</sub></td>
 <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/><br/><sub>VS Code</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="48" height="48" alt="Vercel"/><br/><sub>Vercel</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="48" height="48" alt="Microsoft"/><br/><sub>Microsoft Fabric</sub></td>
+<td align="center"><img src="https://img.icons8.com/color/96/microsoft.png" width="48" height="48" alt="Microsoft"/><br/><sub>Microsoft Fabric</sub></td>
 </tr>
 </table>
+
 ---
 
 ## 🚀 Featured Projects
