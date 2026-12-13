@@ -185,6 +185,7 @@ An LLM-powered waste segregation assistant that classifies waste into Wet, Dry, 
 
 <a href="https://github.com/Sanjai1116/ecosort-ai"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://ecosort-ai-delta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/15eSFIHalu7nOXRA0yNEqOyQ69q8nTmwV/view" target="_blank"><img src="https://img.shields.io/badge/Internship_Certificate-1M1B-B99A52?style=for-the-badge&logo=googledrive&logoColor=white" alt="1M1B Internship Certificate"/></a>
 
 ---
 
@@ -197,6 +198,7 @@ Analyzed a 4,000-record, 28-variable agriculture dataset to identify seasonal pa
 **Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn
 
 <a href="https://github.com/Sanjai1116/Seasonal-Agriculture-Performance-Analysis"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/13zKb4hXOiDFyz7oal2HPUfpIDnZSVutU/view" target="_blank"><img src="https://img.shields.io/badge/Internship_Certificate-VOIS-B99A52?style=for-the-badge&logo=googledrive&logoColor=white" alt="VOIS Internship Certificate"/></a>
 
 ---
 
