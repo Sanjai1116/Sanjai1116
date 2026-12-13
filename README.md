@@ -50,7 +50,7 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 <td align="center"><img src="https://cdn.simpleicons.org/linux/FCC624" width="48" height="48" alt="Linux"/><br/><sub>Linux</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/security-checked.png" width="48" height="48" alt="Cybersecurity"/><br/><sub>Cybersecurity</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/network.png" width="48" height="48" alt="Networking"/><br/><sub>Networking</sub></td>
-<td align="center"><img src="https://img.icons8.com/color/96/email-open.png" width="48" height="48" alt="Phishing Detection"/><br/><sub>Phishing Detection</sub></td>
+<td align="center"><img src="https://img.icons8.com/color/96/phishing.png" width="48" height="48" alt="Phishing Detection"/><br/><sub>Phishing Detection</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/lock--v1.png" width="48" height="48" alt="RBAC"/><br/><sub>RBAC</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/tryhackme/212C42" width="48" height="48" alt="TryHackMe"/><br/><sub>TryHackMe</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/cisco/049FD9" width="48" height="48" alt="Cisco"/><br/><sub>Packet Tracer</sub></td>
@@ -64,7 +64,7 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 <td align="center"><img src="https://cdn.simpleicons.org/python/3776AB" width="48" height="48" alt="Python"/><br/><sub>Python</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="48" height="48" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/html5/E34F26" width="48" height="48" alt="HTML5"/><br/><sub>HTML5</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/css3/1572B6" width="48" height="48" alt="CSS3"/><br/><sub>CSS3</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3"/><br/><sub>CSS3</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/database.png" width="48" height="48" alt="SQL"/><br/><sub>SQL</sub></td>
 </tr>
 </table>
@@ -87,10 +87,10 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 <tr>
 <td align="center"><img src="https://cdn.simpleicons.org/pandas/150458" width="48" height="48" alt="Pandas"/><br/><sub>Pandas</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/numpy/013243" width="48" height="48" alt="NumPy"/><br/><sub>NumPy</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/matplotlib/11557C" width="48" height="48" alt="Matplotlib"/><br/><sub>Matplotlib</sub></td>
+<td align="center"><img src="https://matplotlib.org/stable/_static/logo2.svg" width="48" height="48" alt="Matplotlib"/><br/><sub>Matplotlib</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/combo-chart--v1.png" width="48" height="48" alt="Seaborn"/><br/><sub>Seaborn</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="48" height="48" alt="Scikit-learn"/><br/><sub>Machine Learning</sub></td>
-<td align="center"><img src="https://img.icons8.com/color/96/text.png" width="48" height="48" alt="NLP"/><br/><sub>NLP</sub></td>
+<td align="center"><img src="https://img.icons8.com/color/96/language.png" width="48" height="48" alt="NLP"/><br/><sub>NLP</sub></td>
 <td align="center"><img src="https://img.icons8.com/color/96/artificial-intelligence.png" width="48" height="48" alt="Generative AI"/><br/><sub>Generative AI</sub></td>
 </tr>
 </table>
@@ -103,9 +103,9 @@ Open to internship opportunities in Cybersecurity, Software Development, Web Dev
 <td align="center"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48" alt="GitHub"/><br/><sub>GitHub</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/firebase/FFCA28" width="48" height="48" alt="Firebase"/><br/><sub>Firebase</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/mysql/4479A1" width="48" height="48" alt="MySQL"/><br/><sub>MySQL Workbench</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="48" height="48" alt="VS Code"/><br/><sub>VS Code</sub></td>
+<td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code"/><br/><sub>VS Code</sub></td>
 <td align="center"><img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="48" height="48" alt="Vercel"/><br/><sub>Vercel</sub></td>
-<td align="center"><img src="https://cdn.simpleicons.org/microsoftfabric/FFFFFF" width="48" height="48" alt="Microsoft Fabric"/><br/><sub>Microsoft Fabric</sub></td>
+<td align="center"><img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="48" height="48" alt="Microsoft"/><br/><sub>Microsoft Fabric</sub></td>
 </tr>
 </table>
 ---
@@ -199,8 +199,8 @@ Analyzed a 4,000-record, 28-variable agriculture dataset to identify seasonal pa
 
 ## 🏆 Certifications
 
-- 🎓 **Cyber Security and Privacy** — NPTEL, IIT Madras · Elite
-- 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)**
+- 🎓 **Cyber Security and Privacy** — NPTEL, IIT Madras · Elite · [Verification Guide](https://nptel.ac.in/faq)
+- 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** · [Verification Guide](https://learn.microsoft.com/en-us/credentials/certifications/cred-share-validate)
 - 🐍 **Python (Basic)** — HackerRank · [Verify Certificate](https://www.hackerrank.com/certificates/41E7580815ED)
 - 🗄️ **SQL (Basic)** — HackerRank · [Verify Certificate](https://www.hackerrank.com/certificates/0793f1982517)
 - 🤖 **Getting Started with Generative AI** — IBM SkillsBuild · [Verify Certificate](https://www.credly.com/go/5xQj1DGH)
