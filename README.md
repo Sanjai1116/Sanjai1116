@@ -186,6 +186,7 @@ An LLM-powered waste segregation assistant that classifies waste into Wet, Dry, 
 
 <a href="https://github.com/Sanjai1116/ecosort-ai"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://ecosort-ai-delta.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-B99A52?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/15eSFIHalu7nOXRA0yNEqOyQ69q8nTmwV/view"><img src="https://img.shields.io/badge/Certificate-View-B99A52?style=for-the-badge&logo=googledrive&logoColor=white"/></a>
 
 ---
 
@@ -198,13 +199,14 @@ Analyzed a 4,000-record, 28-variable agriculture dataset to identify seasonal pa
 **Tools:** Python · Pandas · NumPy · Matplotlib · Seaborn
 
 <a href="https://github.com/Sanjai1116/Seasonal-Agriculture-Performance-Analysis"><img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://drive.google.com/file/d/13zKb4hXOiDFyz7oal2HPUfpIDnZSVutU/view"><img src="https://img.shields.io/badge/Certificate-View-B99A52?style=for-the-badge&logo=googledrive&logoColor=white"/></a>
 
 ---
 
 ## 🏆 Certifications
 
-- 🎓 **Cyber Security and Privacy** — NPTEL, IIT Madras · Elite · [Verification Guide](https://nptel.ac.in/faq)
-- 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** · [Verification Guide](https://learn.microsoft.com/en-us/credentials/certifications/cred-share-validate)
+- 🎓 **Cyber Security and Privacy** — NPTEL, IIT Madras · Elite · [Verify Certificate](https://beta.nptel.ac.in/verify/NOC-V5FG-NDA5-CB28E)
+- 🏅 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** · [View Certificate](https://drive.google.com/file/d/1pIxB3WibroIX71_uDl5DLpMzXJ5mQvj6/view?usp=drive_open)
 - 🐍 **Python (Basic)** — HackerRank · [Verify Certificate](https://www.hackerrank.com/certificates/41E7580815ED)
 - 🗄️ **SQL (Basic)** — HackerRank · [Verify Certificate](https://www.hackerrank.com/certificates/0793f1982517)
 - 🤖 **Getting Started with Generative AI** — IBM SkillsBuild · [Verify Certificate](https://www.credly.com/go/5xQj1DGH)
