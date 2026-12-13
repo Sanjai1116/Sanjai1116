@@ -17,10 +17,9 @@
 <a href="https://tryhackme.com/p/sanjaigpm1106">
 <img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/>
 </a>
-<a href="mailto:sanjaigpm1106@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sanjaigpm1106@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Email-Contact-BB4430?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-
 </div>
 
 ---
